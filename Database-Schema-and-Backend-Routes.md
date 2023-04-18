@@ -58,5 +58,7 @@
 `POST /api/lists/:id/add`
 * Create a new stock in watchlist
 
-### Watchlists
+### stock
 
+`DELETE /api/stocks/:id`
+* Delete a stock in watchlist
