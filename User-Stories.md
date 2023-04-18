@@ -70,7 +70,7 @@
 
 ### Deleting Assets (Sell)
 
-* As a logged in user, I want to be able to delete my Assets (sell everything on one stock).
+* As a logged in user, I want to be able to delete my assets (sell everything on one stock).
   * When I'm on the `/stock/:id` pages:
     * I can click 'sell' button to delete an asset.
       * So that I can have more available cash.
