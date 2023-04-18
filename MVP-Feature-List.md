@@ -32,7 +32,7 @@ Smart Trade is a stock trading website for users to buy/sell stocks. We provide 
 ## 7. Transactions
 * Logged in users can buy or sell stocks with their available cash. Cash and assets will change depending on users' decisions.
 
-# MVP Bonus Features
+# Bonus Features
 
 ## 8. Ability to change portfolio / AWS Implementation for profile image
 * Logged in users can edit their available cash and upload profile image by implementing AWS.
