@@ -10,7 +10,7 @@
     * I would like the website to log me in upon successful completion of the sign-up form.
   * When I enter invalid data on the sign-up form:
     * I would like the website to inform me of the validations I failed to pass, including no inputs in any input boxes and invalid email address.
-    * All inputs will be repopulated to the form when validations fail.
+    * Inputs will be repopulated to the form after validations fail.
 
 ### Log in
 
@@ -21,7 +21,7 @@
   * When I enter invalid data on the log-up form:
     * I would like the website to inform me of the validations I failed to pass, including no inputs in any input boxes or email and password do not 
       match.
-      * All inputs will be repopulated to the form when validations fail.
+      * Inputs will be repopulated to the form when validations fail.
 
 ### Demo User
 
@@ -36,3 +36,40 @@
   * While on any page of the site:
     * I can log out of my account and be redirected to `/Home` page.
       * So that I can easily log out to keep my information secure.
+
+
+## Assets (stocks owned by user)
+
+### Create Assets (Purchase)
+
+* As a logged in user, I want to be able to create new assets (Purchase stocks).
+  * When I'm on the `/stock/:id` page:
+    * I can click 'buy' button to post new assets.
+      * So that I can make purchases of this stock.
+
+### View Assets
+
+* As a logged in _or_ logged out user, I want to be able to view my all assets.
+  * When I'm on the `/main` page:
+    * I can view my all assets, including shares, ticker symbol, and its current market price.
+      * So that I can read and consider which stocks I want to buy or sell.
+
+* As a logged in _or_ logged out user, I want to be able to view my assets on individual stock.
+  * When I'm on the `/stock/:id` page:
+    * I can view my asset on the stock, including shares, ticker symbol, average cost, and its current market price.
+      * So that I can read and consider whether I want to buy or sell this stock.
+
+
+### Updating Assets
+
+* As a logged in user, I want to be able to edit my current assets (buy or sell my assets).
+  * When I'm on the `/stock/:id` pages:
+    * If I already own the assets, I can click 'buy' or 'sell' button to edit shares and average cost in asset (buying or selling the stock).
+      * So that I can adjust my investment in stocks.
+
+### Deleting Assets (Sell)
+
+* As a logged in user, I want to be able to delete my Assets (sell everything on one stock).
+  * When I'm on the `/stock/:id` pages:
+    * I can click 'sell' button to delete an asset.
+      * So that I can have more available cash.
