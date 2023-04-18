@@ -38,6 +38,7 @@
       * So that I can easily log out to keep my information secure.
 
 
+
 ## Assets (stocks owned by user)
 
 ### Create Assets (Purchase)
