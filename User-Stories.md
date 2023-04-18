@@ -74,3 +74,38 @@
   * When I'm on the `/stock/:id` pages:
     * I can click 'sell' button to delete an asset.
       * So that I can have more available cash.
+
+
+
+## Watchlists
+
+### Create Watchlists
+
+* As a logged in user, I want to be able to create new watchlists.
+  * When I'm on the `/main` page:
+    * I can create new Watchlist.
+      * So that I can keep tracking my favorite stocks.
+
+### View Watchlists
+
+* As a logged in _or_ logged out user, I want to be able to view my all watchlists.
+  * When I'm on the `/main` page:
+    * I can view my all watchlists with their names.
+    * When I click on one of them, drop down menu shows all stocks in the watchlist, including ticker symbols and market prices.
+
+### Updating Watchlists
+
+* As a logged in user, I want to be able to update watchlists.
+  * When I'm on the `/main` pages:
+    * I am able to change name of watchlist.
+  * When I'm on the `/stock/:id` pages:
+    * I am able to add a stock to a watchlist
+    * so that I know the change of price on the stock.
+
+### Deleting Watchlists
+
+* As a logged in user, I want to be able to delete watchlists.
+  * When I'm on the `/stock/:id` pages:
+    * I can click on the watchlist and delete it,
+      * So that I can remove it when it is not needed anymore.
+
