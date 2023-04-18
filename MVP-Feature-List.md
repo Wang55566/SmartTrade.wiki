@@ -14,3 +14,26 @@ Smart Trade is a stock trading website for users to buy/sell stocks. We provide 
 * Logged in users can view one asset or all assets.
 * Logged in users can create new assets.
 * Logged in users can edit and delete their own assets.
+
+## 4. Watchlists
+* Logged in users can view watchlists on the main page.
+* Logged in users can create new watchlists.
+* Logged in users can add a stock in a watchlist.
+* Logged in users can edit or delete watchlists.
+
+## 5. Search
+* Logged in users can search stocks for its market price, shares users owned, average costs, and more information.
+
+# MVP Future Features
+
+## 6. More stock details
+* Logged in users can view more information on a stock on stock page, such as 'about the company', statistics, and news about the stock.
+
+## 7. Transactions
+* Logged in users can buy or sell stocks with their available cash. Cash and assets will change depending on users' decisions.
+
+# MVP Bonus Features
+
+## 8. Ability to change portfolio / AWS Implementation for profile image
+* Logged in users can edit their available cash and upload profile image by implementing AWS.
+
