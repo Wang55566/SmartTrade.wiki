@@ -39,3 +39,19 @@
 `DELETE /api/assets/:id`
 * Delete an asset
 
+### Assets
+`GET /api/lists/`
+* Return the information of all lists
+
+`GET /api/lists/:id`
+* Return the information of one list
+
+`POST /api/lists/`
+* Create a new list
+
+`PUT /api/lists/:id`
+* Update name of the list
+
+`DELETE /api/lists/:id`
+* Delete a list
+
