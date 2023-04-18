@@ -1,1 +1,41 @@
 ## Database Schema
+![Database Schema](https://user-images.githubusercontent.com/110356602/232722297-2658b395-0b47-4848-9233-05f078322537.png)
+
+## Backend Routes
+
+### Users
+`GET /api/users/`
+* Returns the information for all users
+
+`GET /api/users/:id`
+* Returns the information for one user
+
+### Sessions
+`GET /api/auth/`
+* Returns the information for the logged in user
+
+`POST /api/auth/signup`
+* Signs a new user up
+
+`POST /api/auth/login`
+* Logs in a user
+
+`DELETE /api/auth/`
+* Logs out a user
+
+### Assets
+`GET /api/assets/`
+* Return the information of all assets
+
+`GET /api/assets/:id`
+* Return the information of one asset
+
+`POST /api/assets/`
+* Create a new asset
+
+`PUT /api/assets/:id`
+* Update an asset
+
+`DELETE /api/assets/:id`
+* Delete an asset
+
