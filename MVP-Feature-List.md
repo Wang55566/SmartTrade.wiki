@@ -18,11 +18,11 @@ Smart Trade is a stock trading website for users to buy/sell stocks. We provide 
 ## 4. Watchlists
 * Logged in users can view watchlists on the main page.
 * Logged in users can create new watchlists.
-* Logged in users can add a stock in a watchlist.
+* Logged in users can add or delete a stock in a watchlist.
 * Logged in users can edit or delete watchlists.
 
 ## 5. Search
-* Logged in users can search stocks for its market price, shares users owned, average costs, and more information.
+* Logged in users can search stocks for its market price, shares users owned, average costs, and perhaps, more information.
 
 # MVP Future Features
 
