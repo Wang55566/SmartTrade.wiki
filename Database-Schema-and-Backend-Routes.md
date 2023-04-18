@@ -39,19 +39,24 @@
 `DELETE /api/assets/:id`
 * Delete an asset
 
-### Assets
+### Watchlists
 `GET /api/lists/`
-* Return the information of all lists
+* Return the information of all watchlists
 
 `GET /api/lists/:id`
-* Return the information of one list
+* Return the information of one watchlist
 
 `POST /api/lists/`
-* Create a new list
+* Create a new watchlist
 
 `PUT /api/lists/:id`
-* Update name of the list
+* Update the watchlist
 
 `DELETE /api/lists/:id`
-* Delete a list
+* Delete a watchlist
+
+`POST /api/lists/:id/add`
+* Create a new stock in watchlist
+
+### Watchlists
 
