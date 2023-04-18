@@ -22,7 +22,7 @@ Smart Trade is a stock trading website for users to buy/sell stocks. We provide 
 * Logged in users can edit or delete watchlists.
 
 ## 5. Search
-* Logged in users can search stocks for its market price, shares users owned, average costs, and perhaps, more information.
+* Logged in users can search a stock for its market price, shares users owned, average costs, and perhaps, more information in the future.
 
 # MVP Future Features
 
